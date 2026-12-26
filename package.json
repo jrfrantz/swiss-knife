@@ -35,7 +35,7 @@
     "ethers": "^6.9.0",
     "framer-motion": "^10.12.17",
     "highlight.js": "^11.2.0",
-    "next": "14.0.3",
+    "next": "15.5.29",
     "next-usequerystate": "^1.13.0",
     "react": "18.2.0",
     "react-dnd": "^16.0.1",
